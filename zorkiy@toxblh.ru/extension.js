@@ -23,7 +23,7 @@ export default class Extension {
                 '/com/system76/Scheduler'
             );
         } catch (e) {
-            console.error('[scheduler-focus] Failed to connect to system76-scheduler:', e);
+            console.error('[zorkiy@toxblh.ru] Failed to connect to system76-scheduler:', e);
             return;
         }
 
@@ -39,7 +39,7 @@ export default class Extension {
             }
         });
 
-        console.log('[scheduler-focus] enabled');
+        console.log('[zorkiy@toxblh.ru] enabled');
     }
 
     disable() {
@@ -49,6 +49,6 @@ export default class Extension {
         }
         proxy = null;
         lastPid = 0;
-        console.log('[scheduler-focus] disabled');
+        console.log('[zorkiy@toxblh.ru] disabled');
     }
 }
